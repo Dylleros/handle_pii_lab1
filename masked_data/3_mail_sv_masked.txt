@@ -1,0 +1,15 @@
+text = """
+Kundärende #48213
+
+Hej! Mitt namn är <PERSON> och jag bor på <ADDRESS>.
+Jag kontaktar er angående min faktura. Mitt personnummer är <PHONE_NUMBER> och
+mitt telefonnummer är <PHONE_NUMBER>. Ni kan också nå mig via e-post på
+<EMAIL_ADDRESS>.
+
+Betalningen drogs från mitt kort <CREDIT_CARD> (giltigt t.o.m. <DATE_TIME>)
+<DATE_TIME>, men jag har inte fått någon bekräftelse. Min kollega
+<PERSON>, som arbetar på Volvo i <LOCATION>, rekommenderade er tjänst.
+
+Med vänlig hälsning,
+<PERSON>
+"""

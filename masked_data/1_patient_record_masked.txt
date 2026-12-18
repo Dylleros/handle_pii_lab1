@@ -1,0 +1,11 @@
+PATIENT NOTE - CONFIDENTIAL
+
+Patient: <PERSON>: <DATE_TIME>
+SSN: <PHONE_NUMBER>
+MRN: <US_BANK_NUMBER>
+Phone: <UK_NHS>
+Address: <ADDRESS><PERSON>Visit date: <DATE_TIME>
+Dr. <PERSON> examined Mr. <PERSON> for persistent chest pain.
+History of hypertension, prescribed Lisinopril 10mg.
+Insurance: BlueCross policy #BC-<US_DRIVER_LICENSE>.
+Follow-up scheduled with Dr. <PERSON> at Massachusetts General Hospital.
